@@ -4,7 +4,7 @@ import HeadingMultiColour from "@/components/HeadingMultiColour.js";
 import Image from 'next/image';
 
 import fold1icon1 from "@/images/project/sree-virutcham-nagar/fold1icon1.svg";
-import fold1icon2 from "@/images/project/sree-virutcham-nagar/fold1icon2.svg";
+// import fold1icon2 from "@/images/project/sree-virutcham-nagar/fold1icon2.svg";
 import fold1icon3 from "@/images/project/sree-virutcham-nagar/fold1icon3.svg";
 import fold1icon4 from "@/images/project/sree-virutcham-nagar/fold1icon4.svg";
 import fold1icon5 from "@/images/project/sree-virutcham-nagar/fold1icon5.svg";
